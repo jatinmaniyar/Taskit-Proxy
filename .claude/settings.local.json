@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(New-Item -ItemType Directory -Force \"E:\\\\code\\\\taskit-proxy\\\\app\\\\routers\")",
+      "Bash(Out-Null)",
+      "Bash(New-Item -ItemType Directory -Force \"E:\\\\code\\\\taskit-proxy\\\\app\\\\models\")",
+      "Bash(New-Item -ItemType Directory -Force \"E:\\\\code\\\\taskit-proxy\\\\app\\\\services\")",
+      "Bash(New-Item -ItemType Directory -Force \"E:\\\\code\\\\taskit-proxy\\\\app\\\\middleware\")",
+      "PowerShell(New-Item *)"
+    ]
+  }
+}
